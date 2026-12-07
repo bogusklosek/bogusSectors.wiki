@@ -3,7 +3,7 @@ Sectors splits one Minecraft world across several Paper servers, one per sector.
 All of it goes through the `api` module. The Sectors plugin ships it, so your plugin only compiles against it.
 
 - [Installation](Installation): the Gradle setup and how to get the service
-- [Sectors and Teleports](Sectors-and-Teleports): looking up sectors, teleporting across them
+- [Sectors and Teleports](Sectors-and-Teleports): looking up sectors and players, teleporting across them
 - [Player Data](Player-Data): data that travels with the player
 - [Arrival Actions and Events](Arrival-Actions-and-Events): doing something when a player leaves or arrives
 - [Sector Channels](Sector-Channels): messages between sectors
