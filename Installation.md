@@ -1,6 +1,6 @@
 ## Gradle
 
-The api is published through [JitPack](https://jitpack.io/#bogusklosek/bogusSectors). There are no release tags yet, so use `master-SNAPSHOT` or a commit hash. Pin a tag once there is one.
+The api is published through [JitPack](https://jitpack.io/#bogusklosek/bogusSectors). Use the tag of the Sectors release your servers run. An api from another version can have methods that plugin lacks, and calling one fails at runtime.
 
 ```kotlin
 repositories {
@@ -10,7 +10,7 @@ repositories {
 
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.3.build.273-stable")
-    compileOnly("com.github.bogusklosek.bogusSectors:api:master-SNAPSHOT")
+    compileOnly("com.github.bogusklosek.bogusSectors:api:1.0.0")
 }
 ```
 
